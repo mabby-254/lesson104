@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Square Root Calculator</title>
+
+<link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css">
+<script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+</head>
+<body>
+
+<h2>Square Root Calculator</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+<button py-click="find_sqrt()">Find Square Root</button>
+
+<p id="result"></p>
+
+<py-script>
+import math
+from js import document
+
+def find_sqrt():
+    num = float(document.getElementById("num").value)
+    result = math.sqrt(num)
+    document.getElementById("result").innerText = "Square Root: " + str(result)
+</py-script>
+
+</body>
+</html>
